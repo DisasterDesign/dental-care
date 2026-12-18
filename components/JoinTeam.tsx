@@ -1,6 +1,6 @@
 'use client';
 
-import { reception } from "@/lib/clinicPhones";
+import { clinicPhone } from "@/lib/clinicPhones";
 import { motion } from 'framer-motion';
 import { Users, Phone, MessageCircle } from 'lucide-react';
 import SparkleIcon from './SparkleIcon';
@@ -95,11 +95,11 @@ export default function JoinTeam() {
                 שלחו קורות חיים בוואטסאפ
               </a>
               <a
-                href={reception.href}
+                href={clinicPhone.href}
                 className="px-8 py-4 rounded-2xl glass-card text-[#1A2B3C] font-medium flex items-center justify-center gap-3 hover:scale-105 transition-all"
               >
                 <Phone className="w-5 h-5 text-[#26BEFF]" />
-                מזכירות <bdi dir="ltr">{reception.number}</bdi>
+                מזכירות <bdi dir="ltr">{clinicPhone.number}</bdi>
               </a>
             </motion.div>
           </div>

@@ -1,4 +1,4 @@
-import { consultation, reception } from "@/lib/clinicPhones";
+import { clinicPhone } from "@/lib/clinicPhones";
 import type { Metadata } from "next";
 import { Assistant } from "next/font/google";
 import Script from "next/script";
@@ -114,7 +114,7 @@ fbq('track', 'PageView');`}
                   "addressLocality": "רמלה",
                   "addressCountry": "IL"
                 },
-                "telephone": [consultation.number, reception.number],
+                "telephone": clinicPhone.number,
                 "openingHours": "Su-Th 08:00-20:00",
                 "medicalSpecialty": "Dentistry",
                 "availableService": [

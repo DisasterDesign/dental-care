@@ -1,6 +1,6 @@
 'use client';
 
-import { consultation } from "@/lib/clinicPhones";
+import { clinicPhone } from "@/lib/clinicPhones";
 import { motion } from 'framer-motion';
 import { Calendar, Phone, MapPin, MessageCircle } from 'lucide-react';
 
@@ -46,11 +46,11 @@ export default function BottomSection() {
                 ייעוץ מהיר בוואטסאפ
               </a>
               <a
-                href={consultation.href}
+                href={clinicPhone.href}
                 className="px-6 py-4 rounded-2xl glass-card text-[#1A2B3C] font-medium flex items-center justify-center gap-3 hover:scale-105 transition-all"
               >
                 <Phone className="w-5 h-5 text-[#26BEFF]" />
-                לקביעת ייעוץ <bdi dir="ltr">{consultation.number}</bdi>
+                לקביעת ייעוץ <bdi dir="ltr">{clinicPhone.number}</bdi>
               </a>
             </div>
 

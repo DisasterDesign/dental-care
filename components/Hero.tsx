@@ -1,5 +1,6 @@
 'use client';
 
+import { clinicPhone } from "@/lib/clinicPhones";
 import { useState } from 'react';
 import { motion, useScroll, useTransform, AnimatePresence } from 'framer-motion';
 import { MapPin, Calendar, Phone, MessageCircle } from 'lucide-react';
@@ -149,7 +150,7 @@ export default function Hero() {
           >
             <HoverStar isVisible={hoveredButton === 'phone'} />
             <motion.a
-              href="tel:054-891-6234"
+              href={clinicPhone.href}
               className="px-6 sm:px-8 md:px-10 py-4 sm:py-5 md:py-6 text-center cursor-pointer rounded-3xl bg-white/40 backdrop-blur-md border border-white/60 flex items-center gap-3 sm:gap-4 md:gap-5 sparkle-hover"
               whileHover={{ y: -10, scale: 1.03, boxShadow: "0 30px 60px rgba(38, 190, 255, 0.2), 0 20px 40px rgba(155, 106, 241, 0.15)", transition: { duration: 0.15 } }}
             >

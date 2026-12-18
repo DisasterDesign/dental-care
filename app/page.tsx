@@ -12,7 +12,7 @@ import Contact from '@/components/Contact';
 import BottomSection from '@/components/BottomSection';
 import Footer from '@/components/Footer';
 import WhatsAppButton from '@/components/WhatsAppButton';
-import CampaignPopup from '@/components/CampaignPopup';
+import PatientVideos from '@/components/PatientVideos';
 import Character from '@/components/Character';
 
 export default function Home() {
@@ -26,6 +26,7 @@ export default function Home() {
         <DoctorIntro />
         <Services />
         <WhyUs />
+        <PatientVideos />
         <Testimonials />
         <FAQ />
         <JoinTeam />
@@ -34,7 +35,6 @@ export default function Home() {
       </main>
       <Footer />
       <WhatsAppButton />
-      <CampaignPopup />
       <Character />
     </div>
   );
