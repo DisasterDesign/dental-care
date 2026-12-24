@@ -12,8 +12,8 @@ const stats = [
     label: 'לקוחות מרוצים',
   },
   {
-    value: '24/7',
-    label: 'שירות חירום',
+    value: '5',
+    label: 'ימי פעילות בשבוע',
   },
   {
     value: 'CT',

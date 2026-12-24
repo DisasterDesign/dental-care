@@ -1,5 +1,6 @@
 'use client';
 
+import ClinicHours from "./ClinicHours";
 import { clinicPhone } from "@/lib/clinicPhones";
 import { useState, useRef, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -286,7 +287,7 @@ export default function Header() {
             </motion.a>
             <div className="flex items-center gap-2 text-[#6B7280]">
               <Clock size={16} />
-              <span>א&apos;-ה&apos; 8:00-20:00</span>
+              <span className="text-sm leading-tight"><ClinicHours compact /></span>
             </div>
           </motion.div>
         </div>
@@ -403,7 +404,7 @@ export default function Header() {
                 </a>
                 <div className="flex items-center gap-2 text-[#6B7280]">
                   <Clock size={16} />
-                  <span>א&apos;-ה&apos; 8:00-20:00</span>
+                  <ClinicHours />
                 </div>
               </motion.div>
             </div>

@@ -1,5 +1,6 @@
 'use client';
 
+import ClinicHours from "./ClinicHours";
 import ClinicPhoneLinks from "@/components/ClinicPhoneLinks";
 import { motion } from 'framer-motion';
 import { MapPin, Phone, Clock, MessageCircle } from 'lucide-react';
@@ -130,8 +131,7 @@ export default function Contact() {
                   </motion.div>
                   <div>
                     <h4 className="font-semibold text-[#1A2B3C] mb-1">שעות פעילות</h4>
-                    <p className="text-[#6B7280]">א&apos;-ה&apos; 8:00-20:00</p>
-                    <p className="text-[#26BEFF] text-sm mt-1">שירות חירום 24/7</p>
+                    <p className="text-[#6B7280]"><ClinicHours /></p>
                   </div>
                 </motion.div>
               </div>

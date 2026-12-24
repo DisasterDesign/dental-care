@@ -1,5 +1,6 @@
 'use client';
 
+import ClinicHours from "./ClinicHours";
 import { motion } from 'framer-motion';
 import { Bot, Clock, Building2, Users } from 'lucide-react';
 import SparkleIcon from './SparkleIcon';
@@ -12,8 +13,8 @@ const benefits = [
   },
   {
     icon: Clock,
-    title: 'שירות חירום 24/7',
-    description: 'זמינים עבורכם בכל שעה - כולל שבתות וחגים',
+    title: 'שעות פעילות',
+    description: <ClinicHours />,
   },
   {
     icon: Building2,

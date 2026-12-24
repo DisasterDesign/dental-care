@@ -1,3 +1,4 @@
+import { regularHours, tuesdayHours } from "@/lib/clinicHours";
 import { clinicPhone } from "@/lib/clinicPhones";
 import type { Metadata } from "next";
 import { Assistant } from "next/font/google";
@@ -115,7 +116,7 @@ fbq('track', 'PageView');`}
                   "addressCountry": "IL"
                 },
                 "telephone": clinicPhone.number,
-                "openingHours": "Su-Th 08:00-20:00",
+                "openingHours": [`Su,Mo,We,Th ${regularHours}`, `Tu ${tuesdayHours}`],
                 "medicalSpecialty": "Dentistry",
                 "availableService": [
                   "השתלות שיניים",
